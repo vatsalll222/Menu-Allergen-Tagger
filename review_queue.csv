@@ -1,0 +1,51 @@
+id,restaurant,dish_name,description,price,preliminary_diet,preliminary_nuts,preliminary_dairy,preliminary_gluten,uncertain_fields,review_reason
+D-002,The Bake House,Chocolate Cake,,150,,no,yes,yes,diet,Cake does not specify whether it is eggless or contains egg.
+D-017,The Bake House,Thali of the Day,Changes daily.,250,,,,,"diet,nuts,dairy,gluten",Opaque or daily-changing menu item; ingredients cannot be safely inferred.
+D-020,Chowpatty Bites,Paneer Tikka Roll,Paneer roll.,180,,no,yes,yes,diet,Mint mayo in roll may contain egg unless verified eggless.
+D-021,Green Leaf Cafe,Veg Club Sandwich,"Triple decker sandwich with vegetables, cheese and mayonnaise.",150,,no,yes,yes,diet,Mayonnaise in sandwich may contain egg unless verified eggless.
+D-025,Green Leaf Cafe,Veg Club Sandwich,"Triple decker sandwich with vegetables, cheese and mayonnaise.",180,,no,yes,yes,diet,Mayonnaise in sandwich may contain egg unless verified eggless.
+D-028,The Bake House,Vegan Kheer,Dairy free kheer.,260,veg,,no,no,nuts,Dairy-free kheer may use almond milk or nut garnish (almonds/cashews).
+D-040,The Bake House,Dessert of the Day,,450,,,,,"diet,nuts,dairy,gluten",Opaque or daily-changing menu item; ingredients cannot be safely inferred.
+D-041,Chowpatty Bites,Grandma's Recipe,A family favourite.,699,,,,,"diet,nuts,dairy,gluten",Opaque or daily-changing menu item; ingredients cannot be safely inferred.
+D-045,The Bake House,Vegan Kheer,Dairy free kheer.,360,veg,,no,no,nuts,Dairy-free kheer may use almond milk or nut garnish (almonds/cashews).
+D-052,Chowpatty Bites,Sizzler of the Week,,350,,,,,"diet,nuts,dairy,gluten",Opaque or daily-changing menu item; ingredients cannot be safely inferred.
+D-060,Udupi Corner,Combo Meal 3,"Main, rice and a dessert.",250,,,,,"diet,nuts,dairy,gluten",Opaque or daily-changing menu item; ingredients cannot be safely inferred.
+D-080,Spice Route,Today's Soup,Ask your server.,250,,,,,"diet,nuts,dairy,gluten",Opaque or daily-changing menu item; ingredients cannot be safely inferred.
+D-081,Udupi Corner,Monsoon Special,Seasonal dish.,350,,,,,"diet,nuts,dairy,gluten",Opaque or daily-changing menu item; ingredients cannot be safely inferred.
+D-082,Green Leaf Cafe,Veg Club Sandwich,,260,,no,yes,yes,diet,Mayonnaise in sandwich may contain egg unless verified eggless.
+D-086,Spice Route,Malai Kofta,Kofta in malai gravy.,90,veg,yes,yes,,gluten,Kofta dumplings may use maida/flour binding; confirm gluten status.
+D-088,Spice Route,Party Platter,Serves four.,699,,,,,"diet,nuts,dairy,gluten",Opaque or daily-changing menu item; ingredients cannot be safely inferred.
+D-093,Punjab Grill House,Chef's Special Curry,,699,,,,,"diet,nuts,dairy,gluten",Opaque or daily-changing menu item; ingredients cannot be safely inferred.
+D-104,Green Leaf Cafe,Veg Burger,Classic burger.,360,,no,yes,yes,diet,Mayo in burger may contain egg unless verified eggless.
+D-107,The Bake House,Rasmalai,Bengali sweet.,90,veg,,yes,no,nuts,Rasmalai is frequently garnished with pistachios or almonds.
+D-113,The Bake House,Vegan Kheer,,120,veg,,no,no,nuts,Dairy-free kheer may use almond milk or nut garnish (almonds/cashews).
+D-129,The Bake House,Vegan Kheer,Dairy free kheer.,90,veg,,no,no,nuts,Dairy-free kheer may use almond milk or nut garnish (almonds/cashews).
+D-136,The Bake House,Rasmalai,Bengali sweet.,420,veg,,yes,no,nuts,Rasmalai is frequently garnished with pistachios or almonds.
+D-142,The Bake House,Walnut Brownie,,150,,yes,yes,yes,diet,Brownie does not specify whether it is eggless or contains egg.
+D-143,Chowpatty Bites,Paneer Tikka Roll,Paneer roll.,120,,no,yes,yes,diet,Mint mayo in roll may contain egg unless verified eggless.
+D-173,Chowpatty Bites,Special Rice,,250,,,,,"diet,nuts,dairy,gluten",Opaque or daily-changing menu item; ingredients cannot be safely inferred.
+D-174,Green Leaf Cafe,Veg Club Sandwich,Club sandwich.,220,,no,yes,yes,diet,Mayonnaise in sandwich may contain egg unless verified eggless.
+D-178,Green Leaf Cafe,Chocolate Truffle Cake,Rich chocolate cake.,320,,no,yes,yes,diet,Cake does not specify whether it is eggless or contains egg.
+D-180,The Bake House,Red Velvet Pastry,Red velvet.,220,,no,yes,yes,diet,Pastry does not specify whether it is eggless or contains egg.
+D-204,The Bake House,Vegan Kheer,Dairy free kheer.,180,veg,,no,no,nuts,Dairy-free kheer may use almond milk or nut garnish (almonds/cashews).
+D-206,Chowpatty Bites,Paneer Tikka Roll,Grilled paneer tikka in a wheat roti with mint mayo.,360,,no,yes,yes,diet,Mint mayo in roll may contain egg unless verified eggless.
+D-209,The Bake House,Rasmalai,Bengali sweet.,220,veg,,yes,no,nuts,Rasmalai is frequently garnished with pistachios or almonds.
+D-216,Green Leaf Cafe,Coleslaw,Creamy slaw.,360,,no,yes,no,diet,Creamy slaw dressing could use egg mayonnaise or dairy cream.
+D-218,Green Leaf Cafe,Chocolate Cake,Rich chocolate cake.,260,,no,yes,yes,diet,Cake does not specify whether it is eggless or contains egg.
+D-222,Green Leaf Cafe,Veg Burger,,90,,no,yes,yes,diet,Mayo in burger may contain egg unless verified eggless.
+D-227,The Bake House,Chocolate Cake,Layered sponge with dark chocolate ganache.,420,,no,yes,yes,diet,Cake does not specify whether it is eggless or contains egg.
+D-231,Green Leaf Cafe,Chocolate Truffle Cake,Rich chocolate cake.,90,,no,yes,yes,diet,Cake does not specify whether it is eggless or contains egg.
+D-233,Spice Route,Navratan Korma,Nine-gem vegetable korma.,90,veg,,,no,"dairy,nuts","Korma gravy typically contains cashews/almonds and cream/paneer, but description omits ingredients."
+D-239,Udupi Corner,House Special Biryani,Our secret recipe.,250,,,,,"diet,nuts,dairy,gluten",Opaque or daily-changing menu item; ingredients cannot be safely inferred.
+D-250,Green Leaf Cafe,Veg Burger,"Potato and pea patty in a bun with mayo, lettuce and a cheese slice.",150,,no,yes,yes,diet,Mayo in burger may contain egg unless verified eggless.
+D-252,Spice Route,Subz Biryani,Dum cooked rice with vegetables.,120,veg,,,no,"dairy,nuts",Vegetable biryani may include ghee and cashews; description does not confirm.
+D-263,The Bake House,Red Velvet Pastry,Red velvet.,360,,no,yes,yes,diet,Pastry does not specify whether it is eggless or contains egg.
+D-268,Spice Route,Mixed Starter Platter,Assorted starters for two.,350,,,,,"diet,nuts,dairy,gluten",Opaque or daily-changing menu item; ingredients cannot be safely inferred.
+D-273,Chowpatty Bites,Paneer Tikka Roll,Paneer roll.,220,,no,yes,yes,diet,Mint mayo in roll may contain egg unless verified eggless.
+D-275,Chowpatty Bites,Chicken Shawarma,Shawarma roll.,90,non-veg,no,,yes,dairy,Garlic sauce/roll dressing dairy status is unverified.
+D-279,Chowpatty Bites,Chicken Shawarma,Grilled chicken in pita with garlic sauce.,90,non-veg,no,,yes,dairy,Garlic sauce/roll dressing dairy status is unverified.
+D-283,The Bake House,Red Velvet Pastry,Red velvet.,150,,no,yes,yes,diet,Pastry does not specify whether it is eggless or contains egg.
+D-288,Green Leaf Cafe,Veg Club Sandwich,Club sandwich.,360,,no,yes,yes,diet,Mayonnaise in sandwich may contain egg unless verified eggless.
+D-293,Chowpatty Bites,Paneer Tikka Roll,Paneer roll.,420,,no,yes,yes,diet,Mint mayo in roll may contain egg unless verified eggless.
+D-297,Green Leaf Cafe,Coleslaw,,150,,no,,no,"dairy,diet",Creamy slaw dressing could use egg mayonnaise or dairy cream.
+D-300,Green Leaf Cafe,Cream of Mushroom Soup,Creamy soup.,120,veg,no,yes,,gluten,Creamy soup may be thickened with wheat flour/roux.

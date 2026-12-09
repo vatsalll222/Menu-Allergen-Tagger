@@ -1,0 +1,1 @@
+"""Menu Allergen Tagger package."""

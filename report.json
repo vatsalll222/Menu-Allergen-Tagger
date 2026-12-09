@@ -1,0 +1,41 @@
+{
+  "total_dishes": 300,
+  "auto_tagged_count": 250,
+  "needs_review_count": 50,
+  "auto_tagged_pct": 83.33,
+  "needs_review_pct": 16.67,
+  "diet_counts": {
+    "veg": 175,
+    "egg": 16,
+    "non-veg": 59
+  },
+  "allergen_yes_counts": {
+    "nuts": 59,
+    "dairy": 153,
+    "gluten": 110
+  },
+  "source_counts": {
+    "rules+kb": 288,
+    "opaque_guard": 12
+  },
+  "restaurant_review_counts": {
+    "Chowpatty Bites": 10,
+    "Green Leaf Cafe": 14,
+    "Punjab Grill House": 1,
+    "Spice Route": 6,
+    "The Bake House": 16,
+    "Udupi Corner": 3
+  },
+  "review_reasons_top": {
+    "Opaque or daily-changing menu item; ingredients cannot be safely inferred.": 12,
+    "Cake does not specify whether it is eggless or contains egg.": 5,
+    "Mint mayo in roll may contain egg unless verified eggless.": 5,
+    "Mayonnaise in sandwich may contain egg unless verified eggless.": 5,
+    "Dairy-free kheer may use almond milk or nut garnish (almonds/cashews).": 5,
+    "Mayo in burger may contain egg unless verified eggless.": 3,
+    "Rasmalai is frequently garnished with pistachios or almonds.": 3,
+    "Pastry does not specify whether it is eggless or contains egg.": 3,
+    "Creamy slaw dressing could use egg mayonnaise or dairy cream.": 2,
+    "Garlic sauce/roll dressing dairy status is unverified.": 2
+  }
+}

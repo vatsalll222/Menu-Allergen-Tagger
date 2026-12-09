@@ -1,0 +1,9 @@
+[project]
+name = "menu-allergen-tagger"
+version = "1.0.0"
+description = "Safety-first menu diet and allergen tagging service"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

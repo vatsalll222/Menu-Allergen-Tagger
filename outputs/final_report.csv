@@ -1,0 +1,28 @@
+section,metric,value
+overall,total_dishes,300.0
+overall,auto_tagged_dishes,233.0
+overall,review_required_dishes,67.0
+overall,unknown_diet_classifications,36.0
+overall,rows_with_unknown_allergen,45.0
+overall,mean_confidence,0.847
+diet_distribution,Veg,187.0
+diet_distribution,Non-Veg,61.0
+diet_distribution,Unknown,36.0
+diet_distribution,Egg,16.0
+nuts_tag,Not detected with sufficient evidence,203.0
+nuts_tag,Detected,61.0
+nuts_tag,Unknown / Human review required,36.0
+dairy_tag,Detected,181.0
+dairy_tag,Not detected with sufficient evidence,92.0
+dairy_tag,Unknown / Human review required,27.0
+gluten_tag,Not detected with sufficient evidence,140.0
+gluten_tag,Detected,134.0
+gluten_tag,Unknown / Human review required,26.0
+review_by_restaurant,Chowpatty Bites,10.0
+review_by_restaurant,Coastal Kitchen,3.0
+review_by_restaurant,Green Leaf Cafe,14.0
+review_by_restaurant,Punjab Grill House,2.0
+review_by_restaurant,Spice Route,11.0
+review_by_restaurant,The Bake House,19.0
+review_by_restaurant,Udupi Corner,5.0
+review_by_restaurant,Wok Express,3.0
